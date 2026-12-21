@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AgentHive · 蜂巢智体 — 多智能体设计工坊</title>
+  <meta name="description" content="AgentHive 蜂巢智体：面向中文用户的开源多智能体设计工坊。可视化设计智能体，连接知识库与 MCP 工具，编排主管与子智能体，一键发布到社区并分享给所有人体验。">
+  <meta name="theme-color" content="#1d1a14">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <style>
+    .boot-splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#f6f3ea;color:#2a2419;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;z-index:9999}
+    .boot-splash img{width:64px;height:64px;border-radius:16px;box-shadow:0 14px 30px -12px rgba(180,120,0,.55);animation:bootPulse 1.4s ease-in-out infinite}
+    .boot-splash p{font-size:14px;letter-spacing:.08em;color:#8a7d66}
+    @keyframes bootPulse{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.04)}}
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="boot-splash">
+      <img src="/static/img/favicon.svg" alt="AgentHive">
+      <p>正在唤醒蜂巢…</p>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <noscript>AgentHive 需要启用 JavaScript 才能运行。</noscript>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

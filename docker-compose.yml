@@ -1,0 +1,18 @@
+services:
+  agenthive:
+    build: .
+    container_name: agenthive
+    ports:
+      - "8000:8000"
+    environment:
+      AGENTHIVE_DATA_DIR: /app/data
+      # 可选：填入任意 OpenAI 兼容模型服务的密钥即可使用真实大模型
+      # OPENAI_API_KEY: sk-...
+      # OPENAI_BASE_URL: https://api.openai.com/v1
+      # OPENAI_MODEL: gpt-4o-mini
+    volumes:
+      - agenthive-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  agenthive-data:

@@ -1,0 +1,15 @@
+# AgentHive core dependencies (tested with Python 3.11+)
+fastapi==0.118.2
+uvicorn==0.37.0
+SQLAlchemy==2.1.5
+pydantic==2.14.4
+PyJWT==2.15.1
+bcrypt==5.1.0
+cryptography==50.0.2
+httpx==0.28.1
+mcp==1.29.0
+pypdf==6.21.1
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+python-multipart==0.0.20
+python-dotenv==1.2.3
